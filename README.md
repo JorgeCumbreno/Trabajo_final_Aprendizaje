@@ -4,7 +4,7 @@ Implementación en Python y PyTorch de un ensamble de $10 \times 10$ Redes de Ho
 
 ## Estructura del repositorio
 
-* `hopfield.py`: implementación de la Red de Hopfield Moderna con estados continuos (transformación bipolar en $[-1, 1]$, normalización $L_2$ y dinámica de actualización iterativa mediante atención $\operatorname{softmax}$).
+* `hopfield.py`: implementación de la Red de Hopfield Moderna con estados continuos (transformación bipolar en $[-1, 1]$, normalización y dinámica de actualización iterativa mediante atención $\text{softmax}$).
 * `interfaz.py`: carga y preprocesamiento del conjunto de datos en escala de grises, particionado regular en cuadrícula de $10 \times 10$ parches, votación por mayoría simple entre las $100$ sub-redes, interfaz gráfica (*CustomTkinter*) y generación de los mapas de diagnóstico.
 * `requirements.txt`: listado de dependencias necesarias para ejecutar el entorno.
 
