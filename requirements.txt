@@ -1,0 +1,7 @@
+pip install torch
+pip install numpy
+pip install customtkinter
+pip install tkintertable
+pip install pillow
+pip install matplotlib
+pip install seaborn
