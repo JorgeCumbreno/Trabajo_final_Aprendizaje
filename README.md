@@ -17,6 +17,6 @@ El sistema emplea el conjunto de datos **Labeled Faces in the Wild (LFW)**:
 
 ## Instalación y orden de ejecución
 
-1. **Instalar las librerías necesarias:**
+**Instalar las librerías necesarias:**
    ```bash
    pip install -r requirements.txt
